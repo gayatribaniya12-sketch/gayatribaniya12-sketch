@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Gayatri! 👋
 
-<!--
-**gayatribaniya12-sketch/gayatribaniya12-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 About Me
+- 🖥️ Smart Computing Student at Kyungdong University
+- 🕹️ Aspiring Game Developer & 3D Artist
+- ☁️ Currently exploring Cloud Computing (AWS) and IoT
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+- **Languages:** Python, HTML/CSS, C# (Unity)
+- **Tools:** Blender, Unity, Arduino, YOLOv8
+- **Platform:** GitHub Pages, AWS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Current Projects
+- **The Knight's Algorithm:** A 2D mobile runner game.
+- **Digital Literacy Research:** Surveying computing students.
